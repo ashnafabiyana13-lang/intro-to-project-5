@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    #grad1 {
+        background-color: rgb(234, 88, 88);
+        background-image: radial-gradient( yellow,blue,violet,aqua); /* for browsers that do not support gradient */
+        height: 100px;
+        width: 500px;
+    }
+
+    
+    body {
+        background-color: antiquewhite;
+        background-image: url(https://imgd.aeplcdn.com/272x153/n/cw/ec/209292/scout-bobber-right-side-view-3.png?isig=0&q=80);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: 300px;
+        background-attachment: fixed;
+    }
+    /* the animation code */
+    @keyframes colorchange {
+        100% {background-color: rgb(14, 223, 153);}
+        20% {background-color: rgb(20, 239, 239);}
+        40% {background-color: rgb(16, 16, 104);}
+        10% {background-color: rgb(122, 6, 230);}
+    }
+    /* the element to apply the animation to */
+    #animation {
+        height: 400px;
+        width: 500px;
+        background-color: rgb(169, 105, 26);
+        animation-name: colorchange;
+        animation-duration: 10s;
+    }
+</style></head>
+<body>
+    <div id="grad1" style="text-align:center";>
+        <h1>Welcome to Motorbikes</h1>
+    </div>
+    <div id="animation" style="text-align:center">
+        You will get every and each service from our company.
+        Although every facillity will require you to pay for that.
+    </div>
+    
+</body>
+</html>
